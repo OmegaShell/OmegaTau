@@ -2,6 +2,14 @@
   <img src="assets/omega-tau.svg" alt="OmegaTau logo" width="120" />
 </p>
 
+<!-- omega-product-overview -->
+# Ω.Τ — OmegaTau
+
+Tokenization and blockchain transactions. Current source baseline: WeSee RWA prototype.
+
+---
+<!-- end omega-product-overview -->
+
 # WeSee
 
 Real-world asset (RWA) tokenization web application prototype.
