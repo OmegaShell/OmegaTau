@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/omega-tau.svg" alt="OmegaTau logo" width="120" />
+</p>
+
 # WeSee
 
 Real-world asset (RWA) tokenization web application prototype.
