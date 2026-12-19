@@ -3,9 +3,8 @@
 </p>
 
 <!-- omega-product-overview -->
-# Ω.Τ — OmegaTau
-
-### Tokenization & Blockchain Transactions
+<h1 align="center">Ω.Τ — OmegaTau</h1>
+<p align="center"><strong>Tokenization &amp; Blockchain Transactions</strong></p>
 
 OmegaTau is the asset tokenization and transaction management layer of OmegaShell, designed to simplify creation, issuance, transfer and management of blockchain-based assets.
 
@@ -32,8 +31,13 @@ Based on MoneyLab's [WeSee](https://github.com/MoneyLab-Finance/wesee) real-worl
 
 [OmegaShell ecosystem](https://github.com/OmegaShell)
 
----
+
 <!-- end omega-product-overview -->
+
+## Upstream reference
+
+<details>
+<summary>Original WeSee documentation (expand)</summary>
 
 # WeSee
 
@@ -44,3 +48,5 @@ Vite-based RWA tokenization interface. Install dependencies and use the developm
 Published interface: https://wesee.ir/
 
 Repository: https://github.com/MoneyLab-Finance/wesee
+
+</details>
