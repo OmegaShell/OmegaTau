@@ -8,27 +8,23 @@
 
 OmegaTau is the asset tokenization and transaction management layer of OmegaShell, designed to simplify creation, issuance, transfer and management of blockchain-based assets.
 
-<!-- omega-readiness-v1 -->
+<!-- omega-maturity-v2 -->
 
 ## Development at a glance
 
-**Frontend prototype** · ■■■□□ **3/5** · updated 2026-12-21
+<img src="https://raw.githubusercontent.com/OmegaShell/.github/main/profile/assets/maturity-3.svg" width="156" alt="Application — 3/6"/> **Application · 3/6** — WeSee application prototype
 
-WeSee is the selected foundation and Tau has an existing published interface. End-to-end tokenization and settlement acceptance remains.
+Existing published Tau interface; end-to-end issuance and service API validation remain open.
 
 **Source strategy:** Selected foundation: [WeSee](https://github.com/MoneyLab-Finance/wesee).
 
-**Next release gate:** Verify testnet issuance and signing, then integrate Iota, Pi, Theta and Phi.
+**Next step:** Verify testnet issuance and signing, then integrate Iota, Pi, Theta and Phi.
 
-<details><summary>How to read readiness</summary>
+**Commercial launch:** separate product-owner acceptance; not certified by this review.
 
-Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+[Six-stage maturity model](https://github.com/OmegaShell#six-stage-product-maturity) · Updated 2026-12-21
 
-R&D publication on rpcnode.ir is independent of commercial deployment approval.
-
-</details>
-
-<!-- end omega-readiness-v1 -->
+<!-- end omega-maturity-v2 -->
 
 ## Capabilities & Development Goals
 
