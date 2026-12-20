@@ -8,6 +8,28 @@
 
 OmegaTau is the asset tokenization and transaction management layer of OmegaShell, designed to simplify creation, issuance, transfer and management of blockchain-based assets.
 
+<!-- omega-readiness-v1 -->
+
+## Development at a glance
+
+**Frontend prototype** · ■■■□□ **3/5** · updated 2026-12-21
+
+WeSee is the selected foundation and Tau has an existing published interface. End-to-end tokenization and settlement acceptance remains.
+
+**Source strategy:** Selected foundation: [WeSee](https://github.com/MoneyLab-Finance/wesee).
+
+**Next release gate:** Verify testnet issuance and signing, then integrate Iota, Pi, Theta and Phi.
+
+<details><summary>How to read readiness</summary>
+
+Readiness gates: 1. scope defined · 2. source baseline recorded · 3. runnable prototype demonstrated · 4. connected R&D acceptance · 5. launch acceptance. The bar counts evidenced sequential gates, not percentage of work or a delivery forecast.
+
+R&D publication on rpcnode.ir is independent of commercial deployment approval.
+
+</details>
+
+<!-- end omega-readiness-v1 -->
+
 ## Capabilities & Development Goals
 
 - Digital asset issuance
